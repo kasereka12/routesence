@@ -1,0 +1,912 @@
+{
+  "brand": {
+    "name": "RouteSense",
+    "slogan": "Choose Better. Move Smarter.",
+    "tagline": "A smart urban mobility solution for Casablanca",
+    "project": "Smart Solution Project",
+    "school": "EMSI Casablanca",
+    "creators": [
+      "Emmanuel",
+      "Yann"
+    ],
+    "mission": "Help people make smarter and more informed travel decisions.",
+    "vision": "Make urban mobility simple, affordable and accessible.",
+    "industry": "Smart Mobility and Transportation Technology",
+    "scope": "Inside Casablanca only. No train.",
+    "checked": "Fares checked November 2026",
+    "euro": "1 euro is about 11 DH (rounded)"
+  },
+  "places": [
+    {
+      "id": "centre",
+      "name": "Centre-ville (Place Mohammed V)",
+      "area": "Centre and Anfa",
+      "lat": 33.59164,
+      "lon": -7.61984
+    },
+    {
+      "id": "casa-port",
+      "name": "Gare Casa Port",
+      "area": "Centre and Anfa",
+      "lat": 33.59938,
+      "lon": -7.61231
+    },
+    {
+      "id": "casa-voyageurs",
+      "name": "Gare Casa Voyageurs",
+      "area": "Centre and Anfa",
+      "lat": 33.59036,
+      "lon": -7.58966
+    },
+    {
+      "id": "hassan-2",
+      "name": "Mosquée Hassan II",
+      "area": "Centre and Anfa",
+      "lat": 33.60822,
+      "lon": -7.63247
+    },
+    {
+      "id": "chu",
+      "name": "CHU Ibn Rochd",
+      "area": "Centre and Anfa",
+      "lat": 33.57928,
+      "lon": -7.61941
+    },
+    {
+      "id": "bourgogne",
+      "name": "Bourgogne",
+      "area": "Centre and Anfa",
+      "lat": 33.59857,
+      "lon": -7.64186
+    },
+    {
+      "id": "ain-diab",
+      "name": "Aïn Diab",
+      "area": "Centre and Anfa",
+      "lat": 33.58116,
+      "lon": -7.68439
+    },
+    {
+      "id": "morocco-mall",
+      "name": "Morocco Mall",
+      "area": "Centre and Anfa",
+      "lat": 33.5757,
+      "lon": -7.70703
+    },
+    {
+      "id": "maarif",
+      "name": "Maârif",
+      "area": "Maârif",
+      "lat": 33.58363,
+      "lon": -7.6367
+    },
+    {
+      "id": "twin-center",
+      "name": "Twin Center",
+      "area": "Maârif",
+      "lat": 33.58658,
+      "lon": -7.63229
+    },
+    {
+      "id": "emsi-roudani",
+      "name": "EMSI (Bd Brahim Roudani)",
+      "area": "Maârif",
+      "lat": 33.58128,
+      "lon": -7.63364
+    },
+    {
+      "id": "emsi-bir-anzarane",
+      "name": "EMSI (Bd Bir Anzarane)",
+      "area": "Maârif",
+      "lat": 33.58359,
+      "lon": -7.64246
+    },
+    {
+      "id": "oasis",
+      "name": "Gare Casa Oasis",
+      "area": "Maârif",
+      "lat": 33.55469,
+      "lon": -7.63142
+    },
+    {
+      "id": "oulfa",
+      "name": "El Oulfa",
+      "area": "Hay Hassani",
+      "lat": 33.5513,
+      "lon": -7.68435
+    },
+    {
+      "id": "laymoune",
+      "name": "Boulevard Laymoune",
+      "area": "Hay Hassani",
+      "lat": 33.54119,
+      "lon": -7.66962
+    },
+    {
+      "id": "lissasfa",
+      "name": "Lissasfa",
+      "area": "Hay Hassani",
+      "lat": 33.53145,
+      "lon": -7.67243
+    },
+    {
+      "id": "hay-hassani",
+      "name": "Hay Hassani",
+      "area": "Hay Hassani",
+      "lat": 33.54704,
+      "lon": -7.67817
+    },
+    {
+      "id": "sidi-maarouf",
+      "name": "Sidi Maârouf",
+      "area": "Aïn Chock",
+      "lat": 33.52861,
+      "lon": -7.64646
+    },
+    {
+      "id": "californie",
+      "name": "Californie",
+      "area": "Aïn Chock",
+      "lat": 33.54119,
+      "lon": -7.62604
+    },
+    {
+      "id": "fsac",
+      "name": "Faculté des sciences Aïn Chock",
+      "area": "Aïn Chock",
+      "lat": 33.5454,
+      "lon": -7.65656
+    },
+    {
+      "id": "derb-sultan",
+      "name": "Derb Sultan",
+      "area": "East",
+      "lat": 33.57217,
+      "lon": -7.59585
+    },
+    {
+      "id": "ben-msik",
+      "name": "Ben M'Sick",
+      "area": "East",
+      "lat": 33.56408,
+      "lon": -7.57974
+    },
+    {
+      "id": "hay-mohammadi",
+      "name": "Hay Mohammadi",
+      "area": "East",
+      "lat": 33.58414,
+      "lon": -7.55696
+    },
+    {
+      "id": "ain-sebaa",
+      "name": "Gare Aïn Sebaâ",
+      "area": "East",
+      "lat": 33.60857,
+      "lon": -7.52415
+    },
+    {
+      "id": "sidi-moumen",
+      "name": "Sidi Moumen",
+      "area": "East",
+      "lat": 33.58438,
+      "lon": -7.50721
+    },
+    {
+      "id": "bernoussi",
+      "name": "Sidi Bernoussi",
+      "area": "East",
+      "lat": 33.61391,
+      "lon": -7.50382
+    }
+  ],
+  "placesSource": "Places: OpenStreetMap. Road distance and car time: OSRM (OpenStreetMap routing), without traffic.",
+  "cityBounds": {
+    "south": 33.45,
+    "west": -7.8,
+    "north": 33.7,
+    "east": -7.4
+  },
+  "popular": [
+    {
+      "from": "oulfa",
+      "to": "twin-center"
+    },
+    {
+      "from": "laymoune",
+      "to": "emsi-roudani"
+    },
+    {
+      "from": "lissasfa",
+      "to": "casa-voyageurs"
+    },
+    {
+      "from": "centre",
+      "to": "morocco-mall"
+    }
+  ],
+  "home": {
+    "promo": {
+      "question": "8 DH by tram or 22 DH by taxi?",
+      "text": "An 8 km trip costs 8 DH by tram and about 22 DH by petit taxi. RouteSense shows this 14 DH difference before you choose."
+    }
+  },
+  "classes": [
+    {
+      "id": "economy",
+      "name": "Economy",
+      "modes": "Tramway, Busway, city bus",
+      "goal": "Lowest cost",
+      "color": "teal"
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "modes": "Red petit taxi, inDrive offer",
+      "goal": "Balance of cost and time",
+      "color": "navy"
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "modes": "Yango, Uber (UberX / XL)",
+      "goal": "Comfort, speed, availability",
+      "color": "amber"
+    },
+    {
+      "id": "car",
+      "name": "My car",
+      "modes": "Personal car",
+      "goal": "Fuel cost + parking entered by the user",
+      "color": "grey"
+    }
+  ],
+  "priorities": [
+    {
+      "id": "cost",
+      "label": "Low cost"
+    },
+    {
+      "id": "speed",
+      "label": "Speed"
+    },
+    {
+      "id": "comfort",
+      "label": "Comfort"
+    },
+    {
+      "id": "connections",
+      "label": "Fewer connections"
+    }
+  ],
+  "trustLevels": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "modes": [
+    {
+      "id": "tram",
+      "class": "economy",
+      "name": "Tramway / Busway",
+      "shows": "Cost, duration, walking, transfers",
+      "priceSource": "Official fares",
+      "trust": "high",
+      "speed": 0,
+      "comfort": 0,
+      "connections": 0
+    },
+    {
+      "id": "bus",
+      "class": "economy",
+      "name": "City bus (Casabus)",
+      "shows": "Line, price, estimated time",
+      "priceSource": "Official fares by line",
+      "trust": "high",
+      "speed": 0,
+      "comfort": 0,
+      "connections": 0
+    },
+    {
+      "id": "taxi",
+      "class": "standard",
+      "name": "Red petit taxi",
+      "shows": "Meter-based estimate",
+      "priceSource": "Regulated meter",
+      "trust": "medium",
+      "speed": 50,
+      "comfort": 50,
+      "connections": 100
+    },
+    {
+      "id": "indrive",
+      "class": "standard",
+      "name": "inDrive",
+      "shows": "Suggested first offer = taxi estimate; final price negotiated",
+      "priceSource": "The app itself",
+      "trust": "low",
+      "speed": 50,
+      "comfort": 50,
+      "connections": 100
+    },
+    {
+      "id": "premium",
+      "class": "premium",
+      "name": "Yango / Uber",
+      "shows": "Simulation at 4 to 5 DH per km; real price shown by the app",
+      "priceSource": "The app itself",
+      "trust": "low",
+      "speed": 100,
+      "comfort": 100,
+      "connections": 100
+    },
+    {
+      "id": "car",
+      "class": "car",
+      "name": "My car",
+      "shows": "Fuel cost + parking from the user's inputs",
+      "priceSource": "Distance, consumption, fuel price",
+      "trust": "medium",
+      "speed": 50,
+      "comfort": 50,
+      "connections": 100
+    }
+  ],
+  "params": {
+    "tram": {
+      "single": 8,
+      "card": 6,
+      "twoTrips": 14,
+      "cardPrice": 15,
+      "monthlyPass": 230,
+      "transferHours": 2
+    },
+    "bus": {
+      "min": 5,
+      "max": 8
+    },
+    "taxi": {
+      "start": 2,
+      "perKm": 2.5,
+      "minimum": 8,
+      "nightFactor": 1.5,
+      "nightFrom": "20:00"
+    },
+    "premium": {
+      "perKmMin": 4,
+      "perKmMax": 5,
+      "from": 5
+    },
+    "car": {
+      "consumption": 7,
+      "petrol": 15.65,
+      "diesel": 16.3
+    }
+  },
+  "fares": [
+    {
+      "mode": "Economy - Tramway / Busway",
+      "price": "8 DH single, 14 DH for 2 trips",
+      "note": "6 DH per trip with rechargeable card (card 15 DH). Free transfer within 2 hours. Monthly pass 230 DH"
+    },
+    {
+      "mode": "Economy - City bus (Casabus)",
+      "price": "5 to 8 DH",
+      "note": "By line: 5 DH on 39 lines, 6 DH on 16, 8 DH on 4 (Medias24, 2024)"
+    },
+    {
+      "mode": "Standard - Red petit taxi",
+      "price": "2 DH start + 0.20 DH per 80 m; minimum about 8 DH",
+      "note": "= about 2.5 DH per km. Night (after 20:00): +50%. Drivers ask for 10 DH minimum (Oct 2026): not confirmed"
+    },
+    {
+      "mode": "Standard - inDrive",
+      "price": "Negotiated",
+      "note": "Passenger proposes a price, driver accepts or counters"
+    },
+    {
+      "mode": "Premium - Yango",
+      "price": "From 5 DH, shown in the app",
+      "note": "Depends on class, distance and traffic. Official site: price shown before booking"
+    },
+    {
+      "mode": "Premium - Uber",
+      "price": "Shown in the app",
+      "note": "Back in Casablanca (UberX, Uber XL) with licensed vehicles"
+    },
+    {
+      "mode": "My car",
+      "price": "About 1 DH per km (fuel)",
+      "note": "Petrol about 15.65 DH/L, diesel about 16.30 DH/L (1 Nov 2026). Parking not included"
+    }
+  ],
+  "simulatorTable": [
+    {
+      "mode": "Economy - Tramway",
+      "k3": "8 (6 card)",
+      "k8": "8 (6 card)",
+      "k15": "8 (6 card)",
+      "how": "Flat fare, any distance"
+    },
+    {
+      "mode": "Economy - Bus",
+      "k3": "5 - 8",
+      "k8": "5 - 8",
+      "k15": "5 - 8",
+      "how": "Flat fare by line"
+    },
+    {
+      "mode": "Standard - Petit taxi",
+      "k3": "9.5",
+      "k8": "22",
+      "k15": "39.5",
+      "how": "2 + 2.5 x km. Night x 1.5"
+    },
+    {
+      "mode": "Standard - inDrive",
+      "k3": "about 10",
+      "k8": "about 22",
+      "k15": "about 40",
+      "how": "Suggested first offer = taxi estimate"
+    },
+    {
+      "mode": "Premium - Yango / Uber",
+      "k3": "12 - 15",
+      "k8": "32 - 40",
+      "k15": "60 - 75",
+      "how": "Simulation 4 to 5 DH/km. Real price in app"
+    },
+    {
+      "mode": "My car (fuel only)",
+      "k3": "3.3",
+      "k8": "8.8",
+      "k15": "16.4",
+      "how": "7 L/100 km x 15.65 DH/L"
+    }
+  ],
+  "limits": "The petit taxi formula comes from the 2012 order reported by La Vie Eco (start 2 DH, 0.20 DH per 80 m, minimum 7.5 DH); a 2026 minimum of 8 DH is commonly reported, and driver unions asked in October 2026 for a 10 DH minimum (not confirmed). The Premium range is a simulation derived from one user report (25 to 40 DH for 6 to 8 km) and must be calibrated with real quotes. The car consumption is a typical value the user can edit. Diesel is about 16.30 DH per liter.",
+  "livePricesNote": "RouteSense compares and guides. It does not promise live prices from Yango, inDrive or Uber until technical access and partnerships exist.",
+  "timesNote": "Travel times and real-time data need a data partnership with Casa Transports or Alsa. No public open-data feed (GTFS) for Casablanca buses and tramway was found.",
+  "plans": [
+    {
+      "id": "free",
+      "name": "RouteSense Free",
+      "price": "0 DH",
+      "period": "",
+      "content": [
+        "Search",
+        "Compare routes",
+        "Fares",
+        "Basic alerts"
+      ]
+    },
+    {
+      "id": "student",
+      "name": "Student Plus",
+      "price": "15 DH",
+      "period": "per month or 99 DH per year",
+      "content": [
+        "Personal alerts",
+        "Saved trips",
+        "Monthly cost tracker",
+        "Student card needed"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "plus",
+      "name": "Plus",
+      "price": "25 DH",
+      "period": "per month or 199 DH per year",
+      "content": [
+        "Personal alerts",
+        "Saved trips",
+        "Monthly cost tracker",
+        "Same features for everyone"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Operators, schools, companies",
+      "price": "Quote",
+      "period": "",
+      "content": [
+        "Dashboards",
+        "Reports",
+        "Partnership features"
+      ]
+    }
+  ],
+  "launchOffer": "Launch offer: Student Plus free for the first 3 months.",
+  "plansNote": "These prices are hypotheses to test. Tell us what you would pay in our survey.",
+  "savings": "An 8 km trip costs about 8 DH by tram and about 22 DH by petit taxi, a difference of 14 DH. One or two good choices per month pay for the Student Plus plan.",
+  "different": [
+    {
+      "label": "Main objective",
+      "text": "Choose the trip that fits the user's needs"
+    },
+    {
+      "label": "Cost",
+      "text": "Compare estimated costs, in dirhams"
+    },
+    {
+      "label": "Time",
+      "text": "Use the desired arrival time"
+    },
+    {
+      "label": "Reliability",
+      "text": "Show date, source and trust level of information"
+    },
+    {
+      "label": "Personalization",
+      "text": "The user chooses priorities"
+    },
+    {
+      "label": "Local adaptation",
+      "text": "Start in Casablanca, then extend"
+    }
+  ],
+  "differentNote": "Competitors already have some of these features. The combination is what we test.",
+  "competitors": [
+    {
+      "name": "Google Maps",
+      "origin": "USA",
+      "product": "Maps, navigation, public transport",
+      "difference": "Ranking that explains cost, time, reliability"
+    },
+    {
+      "name": "Moovit",
+      "origin": "Israel",
+      "product": "Transit routes, schedules, alerts (incl. Casablanca)",
+      "difference": "Focus on total budget and user priorities"
+    },
+    {
+      "name": "Citymapper",
+      "origin": "United Kingdom",
+      "product": "Multimodal urban planning",
+      "difference": "Budget-based choice, local fares"
+    },
+    {
+      "name": "Transit",
+      "origin": "Canada",
+      "product": "Real-time public transport",
+      "difference": "Detailed cost and trust level"
+    },
+    {
+      "name": "Waze",
+      "origin": "Israel (Google)",
+      "product": "Driver navigation, community reports",
+      "difference": "All modes and their costs, not only driving"
+    },
+    {
+      "name": "Casamoov",
+      "origin": "Morocco",
+      "product": "Casablanca public transport planning",
+      "difference": "Personal cost and extension to other options"
+    },
+    {
+      "name": "TOBIS",
+      "origin": "Morocco",
+      "product": "Smart bus services and information",
+      "difference": "Multimodal comparison, not bus only"
+    }
+  ],
+  "partners": {
+    "intro": "Later users: transport operators, schools and companies that want to understand travel needs or offer a mobility service to their members.",
+    "items": [
+      "Dashboards",
+      "Reports",
+      "Partnership features",
+      "Pricing on quote"
+    ]
+  },
+  "roadmap": [
+    {
+      "title": "Validate the problem",
+      "text": "Interview users about real difficulties"
+    },
+    {
+      "title": "Start with one city",
+      "text": "Casablanca, if the transport data is available"
+    },
+    {
+      "title": "Build a minimum viable product",
+      "text": "Search and cost/time comparison first"
+    },
+    {
+      "title": "Compare with existing apps",
+      "text": "Same trips on RouteSense, Google Maps, Moovit"
+    },
+    {
+      "title": "Measure user satisfaction",
+      "text": "Do users find a suitable trip more easily?"
+    },
+    {
+      "title": "Expand gradually",
+      "text": "Other cities, operator partnerships, advanced functions"
+    }
+  ],
+  "future": "In the future, RouteSense could help cities understand travel patterns and support sustainable mobility. Our ambition is not another navigation app, but to help people make better travel decisions.",
+  "community": {
+    "modes": [
+      "Tramway",
+      "Busway",
+      "Bus (Casabus)",
+      "Red petit taxi",
+      "Other"
+    ],
+    "types": [
+      "Delay",
+      "Disruption",
+      "Crowded",
+      "Other"
+    ],
+    "note": "Community reports need verification. A report starts with a Low trust level and rises when other travelers confirm it. RouteSense never guarantees a trip."
+  },
+  "survey": {
+    "intro": "Help us check that RouteSense answers a real need. 15 questions, about 3 minutes.",
+    "note": "Percentage = answers for one option / total answers x 100. Results show only real answers collected here.",
+    "sections": [
+      {
+        "title": "A. About you",
+        "questions": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "title": "B. Travel habits",
+        "questions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "title": "C. The RouteSense idea",
+        "questions": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "title": "D. Price",
+        "questions": [
+          13,
+          14,
+          15
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "n": 1,
+        "q": "Age group",
+        "type": "single",
+        "options": [
+          "18-22",
+          "23-30",
+          "31-45",
+          "46+"
+        ]
+      },
+      {
+        "n": 2,
+        "q": "Your situation",
+        "type": "single",
+        "options": [
+          "Student",
+          "Employee",
+          "Self-employed",
+          "Other"
+        ]
+      },
+      {
+        "n": 3,
+        "q": "Monthly budget for transport",
+        "type": "single",
+        "options": [
+          "Under 100 DH",
+          "100-299 DH",
+          "300-599 DH",
+          "600-999 DH",
+          "1,000+ DH"
+        ]
+      },
+      {
+        "n": 4,
+        "q": "Transport used in the last month (several)",
+        "type": "multi",
+        "options": [
+          "Tramway",
+          "Busway",
+          "Bus (Casabus)",
+          "Red petit taxi",
+          "Yango",
+          "inDrive",
+          "Uber",
+          "Personal car",
+          "Walking or cycling",
+          "Other"
+        ]
+      },
+      {
+        "n": 5,
+        "q": "Trips per week",
+        "type": "single",
+        "options": [
+          "1-2",
+          "3-5",
+          "6-10",
+          "11+"
+        ]
+      },
+      {
+        "n": 6,
+        "q": "Typical trip length",
+        "type": "single",
+        "options": [
+          "Under 5 km",
+          "5-10 km",
+          "10-20 km",
+          "20+ km"
+        ]
+      },
+      {
+        "n": 7,
+        "q": "Biggest travel problems (up to 2)",
+        "type": "multi",
+        "max": 2,
+        "options": [
+          "Delays",
+          "High cost",
+          "Unreliable information",
+          "Too many connections",
+          "Comfort and safety",
+          "Finding a taxi"
+        ]
+      },
+      {
+        "n": 8,
+        "q": "What matters most when choosing",
+        "type": "single",
+        "options": [
+          "Price",
+          "Time",
+          "Comfort",
+          "Reliability",
+          "Fewer connections"
+        ]
+      },
+      {
+        "n": 9,
+        "q": "Navigation apps you use",
+        "type": "multi",
+        "options": [
+          "Google Maps",
+          "Moovit",
+          "Waze",
+          "Casamoov",
+          "Casabus app",
+          "TOBIS",
+          "None"
+        ]
+      },
+      {
+        "n": 10,
+        "q": "Would you use an app comparing Economy, Standard and Premium options by cost and time?",
+        "type": "scale",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "hint": "1 (no) to 5 (definitely)"
+      },
+      {
+        "n": 11,
+        "q": "Most useful feature",
+        "type": "single",
+        "options": [
+          "Budget-first search",
+          "Smart Route Score",
+          "Reliability indicator",
+          "Community delay reports",
+          "Taxi vs app price comparison"
+        ]
+      },
+      {
+        "n": 12,
+        "q": "Trust in community delay reports",
+        "type": "scale",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "hint": "1 to 5"
+      },
+      {
+        "n": 13,
+        "q": "Maximum you would pay per month for RouteSense Plus",
+        "type": "single",
+        "options": [
+          "0 DH",
+          "Up to 10 DH",
+          "10-20 DH",
+          "20-30 DH",
+          "30-50 DH",
+          "More than 50 DH"
+        ]
+      },
+      {
+        "n": 14,
+        "q": "Preferred business model",
+        "type": "single",
+        "options": [
+          "Free with ads",
+          "Plus subscription",
+          "Pay per use",
+          "Free through school or operator"
+        ]
+      },
+      {
+        "n": 15,
+        "q": "What would you change about the way you travel? (open)",
+        "type": "text",
+        "optional": true
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "How do you get the prices of Yango, inDrive and Uber?",
+      "a": "We do not promise live prices. RouteSense shows an estimate, or the price typed by the user, clearly marked as an estimate. Live prices would need technical access and a partnership."
+    },
+    {
+      "q": "How is RouteSense different from Google Maps and Moovit?",
+      "a": "They already give routes and schedules. We want to add the cost of each option, the user's priorities and a trust level for information. This is a hypothesis that we must test."
+    },
+    {
+      "q": "Where does the transport data come from?",
+      "a": "We did not find a public open-data feed for Casablanca buses and tramway. We would need a partnership with Casa Transports or Alsa. Casabus already has its own app."
+    },
+    {
+      "q": "How do you make sure the information is reliable?",
+      "a": "RouteSense shows the source, the date and a trust level. Community reports need verification. We never guarantee a trip."
+    },
+    {
+      "q": "Are ride-hailing apps allowed in Morocco?",
+      "a": "The rules have changed over time and can change again. Uber returned to Casablanca with licensed vehicles. We treat this as a risk and we will check the regulation before any partnership."
+    },
+    {
+      "q": "Why is there no train in RouteSense?",
+      "a": "RouteSense is for trips inside Casablanca. The train is mainly for longer trips between cities."
+    },
+    {
+      "q": "How will RouteSense make money?",
+      "a": "A free version, then RouteSense Plus: 15 dirhams per month for students and 25 dirhams for others. We could also sell services to operators, schools and companies. These prices are hypotheses to test."
+    }
+  ],
+  "sources": [
+    "Le Desk, \"Busway de Casablanca: les tarifs revus a la baisse\": single ticket kept at 8 DH, 2 trips at 14 DH, rechargeable card price lowered to 15 DH.",
+    "Mapa-Metro, Casablanca tramway page: single ticket 8 DH, trip with rechargeable card 6 DH plus 15 DH card, monthly pass 230 DH, free transfer for 2 hours.",
+    "Medias24, 14 May 2024, bus-busway-tramway fare proposal: bus prices of 5, 6 and 8 DH by line.",
+    "Le360, 8 October 2026: petit taxi drivers ask for a minimum fare of 10 DH (15 DH for a group of three).",
+    "Hespress FR, \"Casablanca: Taxis rouges/passagers\": normal petit taxi ride around 8 to 8.50 DH.",
+    "Yango official Morocco page (yango.com/fr_ma): rides from 5 MAD, price shown before booking, service in Casablanca, Rabat and Tangier. Afrique-Sur7: prices rise at rush hour and in rain.",
+    "Uber Morocco newsroom, La Vie Eco and Le Matin: Uber is back in Casablanca and Marrakech with UberX and Uber XL on licensed vehicles.",
+    "La Vie Eco: Casablanca petit taxi meter (start 2 DH, 0.20 DH per 80 m, minimum 7.5 DH, 2012 order). Expat Focus and Welcome Pickups: 50% night surcharge after 20:00.",
+    "Le Site Info and Bladi, 1 November 2026: petrol about 15.65 DH per liter and diesel about 16.30 DH per liter at one station display (other displays: 15.50 and 16.90).",
+    "Bladi.net and Hespress: Bank Al-Maghrib euro reference rate (10.727 DH on 12 August 2026)."
+  ]
+}
